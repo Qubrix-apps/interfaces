@@ -7,8 +7,6 @@ The Qubrix contracts are `ShieldedPool` and its two verifiers, with source in
 [Qubrix-apps/contracts](https://github.com/Qubrix-apps/contracts). Everything else is public infrastructure (Uniswap V3 and
 the Poseidon library), and this repository lists where it lives.
 
-## Files
-
 | Path | Contents |
 | :--- | :--- |
 | `abi/ShieldedPool.json` | The ABI of the pool |
@@ -42,13 +40,6 @@ WETH and USDG are the base tokens that notes hold. SPCX and NVDA only appear as 
 
 ## Use
 
-```bash
-npm ci
-npm run typecheck
-npm test
-npx tsx examples/read-pool.ts
-```
-
 ```ts
 import { deployments, shieldedPoolAbi } from "./src/index.ts";
 
@@ -58,15 +49,15 @@ const { shieldedPool } = deployments[4663].contracts;
 `REGISTERED_POOLS` lists the five Uniswap V3 pools that the pool can open positions in, `TREE_LEVELS` the depth of the
 note tree and `MAX_FEE_BPS` the maximum platform fee that the contract accepts.
 
+Run the checks and the example:
+
+- `npm ci && npm run typecheck && npm test` checks the types, the addresses, the chain IDs and the ABI surface.
+- `npx tsx examples/read-pool.ts` reads the pool with viem and prints what it finds on Robinhood Chain.
+
 ## Related
 
-| Repository | What it holds |
-| :--- | :--- |
-| [contracts](https://github.com/Qubrix-apps/contracts) | The contract source and a script that rebuilds the bytecode |
-| [circuits](https://github.com/Qubrix-apps/circuits) | The ZK circuits and the ceremony keys |
-| [verify](https://github.com/Qubrix-apps/verify) | Checks that an address runs the Qubrix contracts |
-| [api](https://github.com/Qubrix-apps/api) | The public read API |
+[contracts](https://github.com/Qubrix-apps/contracts) · [circuits](https://github.com/Qubrix-apps/circuits) · [docs](https://github.com/Qubrix-apps/docs) · [verify](https://github.com/Qubrix-apps/verify) · [api](https://github.com/Qubrix-apps/api)
 
 ## License
 
-[MIT](LICENSE)
+MIT
