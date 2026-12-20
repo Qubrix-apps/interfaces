@@ -1,0 +1,23 @@
+{
+  "chainId": 4663,
+  "name": "Robinhood Chain",
+  "rpc": "https://rpc.mainnet.chain.robinhood.com",
+  "explorer": "https://robinhoodchain.blockscout.com",
+  "deployBlock": 109068956,
+  "contracts": {
+    "shieldedPool": "0xb09282Fb7ba57811299096c022d69764f149022d",
+    "spendVerifier": "0x89a0a54BEE97Dc19b3c66c91FE5325a0252f923C",
+    "positionVerifier": "0xD4e5386c08e9283072433148b7AAE9a36b0521bE",
+    "poseidonT3": "0x3333333C0A88F9BE4fd23ed0536F9B6c427e3B93",
+    "poseidonT4": "0x4443338EF595F44e0121df4C21102677B142ECF0",
+    "positionManager": "0x73991a25C818Bf1f1128dEAaB1492D45638DE0D3",
+    "swapRouter": "0xCaf681a66D020601342297493863E78C959E5cb2",
+    "quoter": "0x33e885eD0Ec9bF04EcfB19341582aADCb4c8A9E7"
+  },
+  "tokens": {
+    "weth": "0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73",
+    "usdg": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+    "spcx": "0x4a0E65A3EcceC6dBe60AE065F2e7bb85Fae35eEa",
+    "nvda": "0xd0601CE157Db5bdC3162BbaC2a2C8aF5320D9EEC"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "chainId": 46630,
+  "name": "Robinhood Chain Testnet",
+  "rpc": "https://rpc.testnet.chain.robinhood.com",
+  "explorer": "https://explorer.testnet.chain.robinhood.com",
+  "deployBlock": 149993159,
+  "contracts": {
+    "shieldedPool": "0xc4625D222F31a20a8A4E533b6f39Cc073462a788",
+    "positionManager": "0x30d182fB9D6acEADF97203e9a3Fa6ef0333046bC",
+    "swapRouter": "0xbb5926ce5b24bA108Ba70F5DdAf58B6fDc4bff3A"
+  },
+  "tokens": {
+    "weth": "0x89Dc1F99360D3BE6eC8F5719D475ee3FeE5f8cab",
+    "usdg": "0x79377a4F6D9BaD9b80d99D8e00F54ceA04b676Ad"
+  }
+}
