@@ -1,0 +1,25 @@
+{
+  "name": "qubrix-interfaces",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ABI and contract addresses used by Qubrix on Robinhood Chain, as typed constants",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test test/*.test.ts",
+    "example": "tsx examples/read-pool.ts"
+  },
+  "dependencies": {
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
